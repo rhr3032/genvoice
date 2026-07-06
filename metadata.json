@@ -1,0 +1,6 @@
+{
+  "name": "GenVoice",
+  "description": "GEN VOICE - A highly-polished, responsive news and blog portal built with React, Tailwind CSS, and Framer Motion. Features interactive weather, standings, search, comments, and rich layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
